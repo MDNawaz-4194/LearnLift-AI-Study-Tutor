@@ -85,4 +85,4 @@ Do not describe preliminary observations as statistically validated performance 
 
 ## Documentation
 
-See the `docs/` folder for the project report, technical documentation and system architecture diagram.
+See the Project Report, Technical Documentation, System Architecture Diagram, folder for the project report, technical documentation and system architecture diagram.
