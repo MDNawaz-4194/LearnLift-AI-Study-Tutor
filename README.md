@@ -86,4 +86,10 @@ Do not describe preliminary observations as statistically validated performance 
 
 ## Documentation
 
-See the Project Report, Technical Documentation, System Architecture Diagram, folder for the project report, technical documentation and system architecture diagram.
+See the 
+
+1. [Download Project Report](./LearnLift_Project_Report.docx)
+2. [Download Technical Documentation](./LearnLift_Technical_Documentation.docx)
+3. [View Architecture Diagram](./LearnLift_System_Architecture.png),
+   
+   folder for the project report, technical documentation and system architecture diagram.
