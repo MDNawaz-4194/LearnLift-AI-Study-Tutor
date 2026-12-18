@@ -50,10 +50,11 @@ The source currently contains provider model identifiers as configuration values
 ## Project structure
 
 ```text
-LearnLift/
+LearnLift-AI-Study-Tutor/
 ├── index.html
 ├── README.md
-└── docs/
+├── LICENSE
+└──.gitignore/
     ├── LearnLift_Project_Report.docx
     ├── LearnLift_Technical_Documentation.docx
     └── LearnLift_System_Architecture.png
